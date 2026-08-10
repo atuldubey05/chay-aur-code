@@ -1,6 +1,6 @@
 function customRender(reactElement , container){
     /*
-    //(setAttribute me agr or bhi attribute hote to code bullky dikhta , isliye ham loop ka use krege )//
+    (setAttribute me agr or bhi attribute hote to code bullky dikhta , isliye ham loop ka use krege )//
 
 
     const domElement = document.createElement(reactElement.type)
@@ -17,7 +17,7 @@ function customRender(reactElement , container){
     const domElement = document.createElement(reactElement.type)
     domElement.innerHTML = reactElement.children
     for(let prop in reactElement.props){
-        if(prop === 'children')continue 
+        if(prop === 'children') continue; 
         // phle log props ke ander he children rakh dete the isliye ye condition lagaye hai 
         domElement.setAttribute(prop, reactElement.props[prop] )
 
@@ -31,7 +31,7 @@ const reactElement = {
     type: 'a',
     props: {
         href: 'https://google.com',
-        target: '_blank',
+        target: '_blank'
     },
     children: 'click me to visit google',
 }

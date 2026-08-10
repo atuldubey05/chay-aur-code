@@ -11,14 +11,13 @@ function MyApp(){
   )
 }
 
- /* aap ka khna hai ki MyApp ke ander jo bhi hai endoff the
- day vo aise he tree like structure me convert hota hai to ham reactElement ko directlly he treelike structure yahi pe rakh de to 
+ /* aap ka khna hai ki MyApp ke ander jo bhi hai endoff the day vo aise he tree like structure me convert hota hai to ham reactElement ko directlly he treelike structure yahi pe rakh de to 
 */
-// aise to nhi chal rha hai , hamne dekha tha ki function ka name capital se start hona chahiye to ham vo kar ke bhi dekhh lete 
+// aise to nhi chal rha hai , hamne dekha tha ki function ka name capital se start hona chahiye to ham vo kar ke bhi dekhh lete hai function ReactElement()
 
-// ye custon react hai or iske liye maine custom render ka code bhi likha tha or yha pe to maine customrender ka code nhi hai yah apr to react ne render ka code likha hai kyuki ye ak method hai to isk aak tarika hai ki kya type ka parameter except kr raha hai hamse . isliye ye yaha pe nhi chal rha hai or voha pe chal rha th akyuki voha pe iska ak khud ka render banaya tha maine 
-
-/*const ReactElement = {
+// ye custon react hai or iske liye maine custom render ka code bhi likha tha or yha pe to maine customrender ka code nhi hai yaha pr to react ne render ka code likha hai kyuki ye ak method hai to iska aak tarika hai ki kya type ka parameter except kr raha hai hamse . isliye ye yaha pe nhi chal rha hai or voha pe chal rha tha kyuki voha pe iska ak khud ka render banaya tha maine 
+   
+/*const ReactElement = {       
     type: 'a',
     props: {
         href: 'https://google.com',
@@ -38,6 +37,8 @@ const anotherElement = (
 
 const anotherUser = "   chai aur react"
 
+// react ka ye syntax hai !! 
+
 const reactElement = React.createElement(
   'a',
   {href: 'https://google.com',target: '_blank' },
@@ -53,7 +54,8 @@ createRoot(document.getElementById('root')).render(
     //<ReactElement />
     //ReactElement() // object aise todhi use kiya jata hai , object ko parenthesis ke bina use kiya jata hai
     
-    //ReactElement
+    //ReactElement   
+    // aise krte hai use 
 
     // anotherElement
      reactElement
